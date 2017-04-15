@@ -6,5 +6,5 @@ ethna add-action HOGE
 #View
 ethna add-view HOGE
 #Template
-ethna add-view HOGE
+ethna add-template HOGE
 ```
